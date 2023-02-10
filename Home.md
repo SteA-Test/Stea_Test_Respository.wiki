@@ -14,7 +14,7 @@
 <center><p style="background-color:#5F9EA0;color:white;">Es sind noch mehrere Optionen m&ouml;glich</p></center>
 <hr>
 
-<center><p title='von Anja Firll'>Diese Internetseite ist noch im Prozess</p></center>
+<center><p title='von >Diese Internetseite ist noch im Prozess</p></center>
 
 <center><sup><em>Ich freue mich über jeden <small>kleinen</small> Fortschritt</em></sup> 
 <img src="Bilder/Testbild.jpg"alt="Bild" height="150" width="200">
