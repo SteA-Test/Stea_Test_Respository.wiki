@@ -1,5 +1,3 @@
-
-
 </head>
 <body style="background-color:white;">
 
@@ -10,7 +8,7 @@
 
 
 <center><h1 style="color:#5F9EA0;">Eine Testseite</h1></center>
-<center><p style="font-family:courier;">von Anja</p></center>
+<center><p style="font-family:courier;">MIO</p></center>
 <center><p style="background-color:#5F9EA0;color:white;">Es sind noch mehrere Optionen m&ouml;glich</p></center>
 <hr>
 
