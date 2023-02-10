@@ -82,12 +82,9 @@ onclick="document.getElementById('demo').innerHTML = Date();">Datum/Uhrzeit <br>
 <img id="Bilder" src="Bilder/Student_new_Start.jpg" style="width:250px">
 <button onclick="document.getElementById('Bilder').src='Bilder/Student_new.jpg'"><h3>Dann kommt der Abschluss</h3></button></center></div>
 
-<hr>
 
 
-<center><a href="file:///P:/HTML/index_Ausbildung.htm" target="_blank"" title="&#9898;&nbsp;&Ouml;ffnet das Thema in einem neuen Fenster!!"><button class="button">Ausbildung<br>Informationen</button></a>
-<a href="><button class="button"><span style='font-size:50px;'>&#9993;</span><br> an mich</button></a>
-<a href="file:///P:/HTML/index.htm"" title="&#9898;&nbsp;Die Startseite ist sehr Wichtig!!"><button class="button">zur&uuml;ck zur <br> Startseite</button></a></center>
+
 
 
 <hr>
