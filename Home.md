@@ -195,7 +195,7 @@ function showSlides(n) {
 
 
 <center><h1 style="color:#5F9EA0;">Eine Testseite</h1></center>
-<center><p style="font-family:courier;">von Anja Firll</p></center>
+<center><p style="font-family:courier;">von Anja</p></center>
 <center><p style="background-color:#5F9EA0;color:white;">Es sind noch mehrere Optionen m&ouml;glich</p></center>
 <hr>
 
@@ -278,7 +278,7 @@ onclick="document.getElementById('demo').innerHTML = Date();">Datum/Uhrzeit <br>
 
 
 <hr>
-<center>&copy; &#9875;Anja Firll &hearts;</center>
+<center>&copy; &#9875;Anja &hearts;</center>
 
 </head>
 </body>
