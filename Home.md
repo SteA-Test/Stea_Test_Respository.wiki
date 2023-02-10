@@ -16,7 +16,7 @@
 
 <center><sup><em>Ich freue mich über jeden <small>kleinen</small> Fortschritt</em></sup> 
 <img src="Bilder/Testbild.jpg"alt="Bild" height="150" width="200">
-Das <abbr title="Bundesinstitut für Berufsbildung">BIBB </abbr>ist ein sehr netter Arbeitgeber
+Das <abbr title=""> </abbr>ist ein sehr netter Arbeitgeber
 <p><bdo dir="rtl">Wer R&uuml;ckw&auml;rts lesen kann ist fit</bdo></p></center>
 <center><h1 style="border: 2px solid #5F9EA0;color:#5F9EA0;">Dieser Rahmen ist optional</h1></center>
 
@@ -98,4 +98,3 @@ onclick="document.getElementById('demo').innerHTML = Date();">Datum/Uhrzeit <br>
 </html>
 
 <title>PEACE</title>
-
